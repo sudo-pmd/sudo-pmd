@@ -1,50 +1,132 @@
-# Hi there 👋, I'm Papa Mamadou Diop (PMD)
+<!-- Bannière d'en-tête animée -->
+<div align="center">
+  <img src="https://vercel.app" width="100%"/>
+</div>
 
-🎓 **3rd Year Engineering Student** in **Computer Engineering & Telecommunications** at **École Polytechnique de Thiès (EPT)**. 
+<!-- Texte animé façon machine à écrire -->
+<div align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
 
-I'm passionate about web development, UI/UX design, interactive 3D applications, and applying technology to solve real-world problems.
-
----
-
-### What I'm Up To
-- 🔭 **Currently working on:** Web platforms, UX design projects, and interactive 3D configurators.
-- 🌱 **Currently learning:** Advanced frontend frameworks, 3D web technologies (Three.js), and data/signal processing...
-- 👯 **Looking to collaborate on:** Open-source web applications, UI/UX initiatives, and student tech projects.
-- 💬 **Ask me about:** HTML/CSS, JavaScript, DataBases, Three.js, and web app design.
-
----
-
-### 🛠️ Tech & Tools
-
-**🌐 Web & Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-**💻 Programming & Engineering**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logo=ansys&logoColor=black)
-
-**📐 CAD, 3D & UI/UX Design**  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51937?style=flat-square&logo=autodesk&logoColor=white)
-![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?style=flat-square&logo=sketchup&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-
-**📊 Office, OS & Dev Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=flat-square&logo=latex&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat-square&logo=microsoft-word&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoft-powerpoint&logoColor=white)
+<!-- Badges de profil et réseaux -->
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Followers" />
+  </a>
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ton.email@exemple.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+</p>
 
 ---
 
-⚡ **Fun fact:** I enjoy managing sports competitions, gaming, and working with 3D models!
+### 👨‍💻 About Me & Current Focus
+
+<table>
+  <tr>
+    <td width="60%">
+      🎓 <b>3rd Year Engineering Student</b> in <b>Computer Engineering & Telecommunications</b> at <b>École Polytechnique de Thiès (EPT)</b>.<br><br>
+      I'm passionate about building modern web platforms, crafting intuitive UI/UX interfaces, creating interactive 3D web experiences, and applying engineering to solve real-world problems.<br><br>
+      <ul>
+        <li>🔭 <b>Currently working on:</b> Web platforms, UX design projects, and interactive 3D configurators.</li>
+        <li>🌱 <b>Currently learning:</b> Advanced frontend frameworks, Three.js, and data/signal processing.</li>
+        <li>👯 <b>Looking to collaborate on:</b> Open-source web apps, UI/UX initiatives, and student tech projects.</li>
+        <li>💬 <b>Ask me about:</b> HTML/CSS, JavaScript, Databases, Three.js, and web app design.</li>
+        <li>⚡ <b>Fun fact:</b> I enjoy managing sports competitions, gaming, and working with 3D models!</li>
+      </ul>
+    </td>
+    <td width="40%" align="center">
+      <!-- Widget de blague développeur aléatoire -->
+      <img src="https://vercel.app" alt="Jokes Card" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### ⏳ Automated Daily Pulse
+
+<!-- START_COUNTDOWN -->
+🎂 **Time until next birthday:** Calculating...
+<!-- END_COUNTDOWN -->
+
+---
+
+### 🛠️ Tech Stack & Engineering Arsenal
+
+<div align="center">
+
+#### 🌐 Web & Frontend Development
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Three.js](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![Bootstrap](https://shields.io)
+
+#### 💻 Programming, Scientific Computing & Simulation
+![Python](https://shields.io)
+![C](https://shields.io)
+![MATLAB](https://shields.io)
+![ANSYS](https://shields.io)
+
+#### 📐 CAD, 3D Modeling & UI/UX Design
+![Figma](https://shields.io)
+![AutoCAD](https://shields.io)
+![SketchUp](https://shields.io)
+![Canva](https://shields.io)
+
+#### 📊 DevOps, OS & Documentation
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Linux](https://shields.io)
+![LaTeX](https://shields.io)
+![Microsoft Excel](https://shields.io)
+![Microsoft Word](https://shields.io)
+![PowerPoint](https://shields.io)
+
+</div>
+
+---
+
+### 🏆 GitHub Trophies & Analytics
+
+<!-- Trophées GitHub -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
+
+<br/>
+
+<!-- Cartes de statistiques côte à côte -->
+<div align="center">
+  <img height="175em" src="https://vercel.app" />
+  <img height="175em" src="https://vercel.app" />
+</div>
+
+<br/>
+
+<!-- Compteur de série de commits (Streak) -->
+<div align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<!-- Graphique d'activité des contributions -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
+
+---
+
+<!-- Pied de page animé -->
+<div align="center">
+  <img src="https://vercel.app" width="100%"/>
+</div>
