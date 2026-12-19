@@ -1,132 +1,60 @@
-<!-- Bannière d'en-tête animée -->
+<!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Papa%20Mamadou%20Diop&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%26%20Telecommunications%20%40%20EPT%20%7C%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%203D&descAlignY=63&descSize=16" width="100%" />
 </div>
 
-<!-- Texte animé façon machine à écrire -->
+<!-- TYPING SVG -->
 <div align="center">
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Papa+Mamadou+Diop+(PMD);3rd+Year+Engineering+Student+%40+%C3%89cole+Polytechnique+de+Thi%C3%A8s;Building+Interactive+3D+Web+Apps+%26+UX+Experiences;Exploring+Three.js%2C+Frontend+Frameworks+%26+Signal+Processing" alt="Typing SVG" />
   </a>
 </div>
 
-<!-- Badges de profil et réseaux -->
-<p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Followers" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
+<!-- PROFILE BADGES & SOCIALS -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=TON_USERNAME&label=Profile%20Views&color=06B6D4&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/TON_USERNAME?label=Followers&style=for-the-badge&color=1E3A8A&logo=github" alt="Followers" />
+  <a href="https://linkedin.com/in/TON_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ton.email@exemple.com">
-    <img src="https://shields.io" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
----
-
-### 👨‍💻 About Me & Current Focus
-
-<table>
-  <tr>
-    <td width="60%">
-      🎓 <b>3rd Year Engineering Student</b> in <b>Computer Engineering & Telecommunications</b> at <b>École Polytechnique de Thiès (EPT)</b>.<br><br>
-      I'm passionate about building modern web platforms, crafting intuitive UI/UX interfaces, creating interactive 3D web experiences, and applying engineering to solve real-world problems.<br><br>
-      <ul>
-        <li>🔭 <b>Currently working on:</b> Web platforms, UX design projects, and interactive 3D configurators.</li>
-        <li>🌱 <b>Currently learning:</b> Advanced frontend frameworks, Three.js, and data/signal processing.</li>
-        <li>👯 <b>Looking to collaborate on:</b> Open-source web apps, UI/UX initiatives, and student tech projects.</li>
-        <li>💬 <b>Ask me about:</b> HTML/CSS, JavaScript, Databases, Three.js, and web app design.</li>
-        <li>⚡ <b>Fun fact:</b> I enjoy managing sports competitions, gaming, and working with 3D models!</li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <!-- Widget de blague développeur aléatoire -->
-      <img src="https://vercel.app" alt="Jokes Card" width="100%" />
-    </td>
-  </tr>
-</table>
-
----
-
-### ⏳ Automated Daily Pulse
-
-<!-- START_COUNTDOWN -->
-🎂 **Time until next birthday:** Calculating...
-<!-- END_COUNTDOWN -->
-
----
-
-### 🛠️ Tech Stack & Engineering Arsenal
-
-<div align="center">
-
-#### 🌐 Web & Frontend Development
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Three.js](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Bootstrap](https://shields.io)
-
-#### 💻 Programming, Scientific Computing & Simulation
-![Python](https://shields.io)
-![C](https://shields.io)
-![MATLAB](https://shields.io)
-![ANSYS](https://shields.io)
-
-#### 📐 CAD, 3D Modeling & UI/UX Design
-![Figma](https://shields.io)
-![AutoCAD](https://shields.io)
-![SketchUp](https://shields.io)
-![Canva](https://shields.io)
-
-#### 📊 DevOps, OS & Documentation
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Linux](https://shields.io)
-![LaTeX](https://shields.io)
-![Microsoft Excel](https://shields.io)
-![Microsoft Word](https://shields.io)
-![PowerPoint](https://shields.io)
-
-</div>
-
----
-
-### 🏆 GitHub Trophies & Analytics
-
-<!-- Trophées GitHub -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <a href="https://ton-portfolio.com">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </div>
 
 <br/>
 
-<!-- Cartes de statistiques côte à côte -->
+---
+
+## 🎂 Next Birthday Countdown
+
+<!-- BIRTHDAY:START -->
 <div align="center">
-  <img height="175em" src="https://vercel.app" />
-  <img height="175em" src="https://vercel.app" />
+
+![Birthday Countdown](https://img.shields.io/badge/Next%20Birthday-Waiting%20for%20first%20sync...-38BDF8?style=for-the-badge&logo=cakephp&logoColor=white)
+
+`░░░░░░░░░░░░░░░░░░░░ 0.0%`  
+*Auto-updated daily via GitHub Actions*
+
 </div>
-
-<br/>
-
-<!-- Compteur de série de commits (Streak) -->
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- Graphique d'activité des contributions -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+<!-- BIRTHDAY:END -->
 
 ---
 
-<!-- Pied de page animé -->
-<div align="center">
-  <img src="https://vercel.app" width="100%"/>
-</div>
+## 👨‍💻 About Me
+
+🎓 **3rd Year Engineering Student** in **Computer Engineering & Telecommunications** at **École Polytechnique de Thiès (EPT)**, Senegal.  
+I'm passionate about **web development**, **UI/UX design**, **interactive 3D applications**, and engineering practical software that solves real-world problems.
+
+```javascript
+const pmd = {
+  name: "Papa Mamadou Diop",
+  alias: "PMD",
+  school: "École Polytechnique de Thiès (EPT)",
+  major: "Computer Engineering & Telecommunications",
+  focus: ["Web Platforms", "UI/UX Design", "Interactive 3D (Three.js)", "Data & Signal Processing"],
+  funFacts: ["Sports competition organizer ⚽", "Gamer 🎮", "3D modeling enthusiast 🧊"]
+};
