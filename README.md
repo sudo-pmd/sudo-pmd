@@ -1,11 +1,14 @@
 <!-- ==================== HERO BANNER ==================== -->
+
+<!-- <div align="center"><img src="./banner.jpg" width="100%" alt="Papa Mamadou Diop Banner" /></div> -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:06B6D4&height=220&section=header&text=Papa%20Mamadou%20Diop&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%26%20Telecoms%20%40%20EPT%20%7C%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%203D&descAlignY=62&descSize=16" width="100%" alt="Papa Mamadou Diop Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:06B6D4&height=220&section=header&text=Papa%20Mamadou%20Diop&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20and%20Telecoms%20%40%20EPT%20%7C%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%203D&descAlignY=62&descSize=16" width="100%" alt="Papa Mamadou Diop Banner" />
 </div>
 
 <!-- ==================== TYPING SVG ==================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Papa+Mamadou+Diop+(PMD);3rd+Year+CS+%26+Telecoms+Student+%40+EPT+Thi%C3%A8s;Web+Platforms+%E2%80%A2+UI%2FUX+Design+%E2%80%A2+Interactive+3D;Three.js+%E2%80%A2+JavaScript+%E2%80%A2+Python+%E2%80%A2+Signal+Processing" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Papa+Mamadou+Diop+(PMD);3rd+Year+CS+and+Telecoms+Student+%40+EPT+Thi%C3%A8s;Web+Platforms+%E2%80%A2+UI%2FUX+Design+%E2%80%A2+Interactive+3D;Three.js+%E2%80%A2+JavaScript+%E2%80%A2+Python+%E2%80%A2+Signal+Processing" alt="Typing Animation" />
 </div>
 
 <!-- ==================== LIVE METRICS BAR ==================== -->
@@ -20,7 +23,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Location-Thi%C3%A8s%2C%20Senegal-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
   <img src="https://img.shields.io/badge/School-%C3%89cole%20Polytechnique%20de%20Thi%C3%A8s-1E3A8A?style=flat-square&logo=academia&logoColor=white" alt="School" />
-  <img src="https://img.shields.io/badge/Track-Computer%20Engineering%20%26%20Telecoms-06B6D4?style=flat-square" alt="Track" />
+  <img src="https://img.shields.io/badge/Track-Computer%20Engineering%20and%20Telecoms-06B6D4?style=flat-square" alt="Track" />
 </div>
 
 <br/>
