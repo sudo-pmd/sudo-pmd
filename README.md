@@ -1,9 +1,8 @@
 <!-- ==================== HERO BANNER ==================== -->
-
-<!-- <div align="center"><img src="./banner.jpg" width="100%" alt="Papa Mamadou Diop Banner" /></div> -->
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:06B6D4&height=220&section=header&text=Papa%20Mamadou%20Diop&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20and%20Telecoms%20%40%20EPT%20%7C%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%203D&descAlignY=62&descSize=16" width="100%" alt="Papa Mamadou Diop Banner" />
+
+  <!-- <img src="./banner.jpg" width="100%" alt="Papa Mamadou Diop Banner" /> -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:06B6D4&height=220&section=header&text=Papa%20Mamadou%20Diop&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%2B%20Telecoms%20%40%20EPT%20%7C%20Web%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%203D&descAlignY=62&descSize=16" width="100%" alt="Papa Mamadou Diop Banner" />
 </div>
 
 <!-- ==================== TYPING SVG ==================== -->
@@ -23,7 +22,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Location-Thi%C3%A8s%2C%20Senegal-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
   <img src="https://img.shields.io/badge/School-%C3%89cole%20Polytechnique%20de%20Thi%C3%A8s-1E3A8A?style=flat-square&logo=academia&logoColor=white" alt="School" />
-  <img src="https://img.shields.io/badge/Track-Computer%20Engineering%20and%20Telecoms-06B6D4?style=flat-square" alt="Track" />
+  <img src="https://img.shields.io/badge/Track-Computer%20Engineering%20%2B%20Telecoms-06B6D4?style=flat-square" alt="Track" />
 </div>
 
 <br/>
@@ -107,12 +106,6 @@ const pmd = {
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sudo-pmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
   <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudo-pmd&theme=tokyonight" alt="Profile Summary Details" />
 </div>
 
@@ -140,11 +133,11 @@ const pmd = {
 <br/>
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudo-pmd&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&area_color=1E3A8A&hide_border=true" alt="Activity Graph" />
+  <img width="96%" src="https://ghchart.rshah.org/06B6D4/sudo-pmd" alt="GitHub Contributions Chart" />
 </div>
 
+<!-- Décommente le bloc ci-dessous uniquement après avoir exécuté la GitHub Action "Daily Profile Update & Snake" (qui crée la branche output) :
 <br/>
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudo-pmd/sudo-pmd/output/github-contribution-grid-snake-dark.svg" />
@@ -152,6 +145,7 @@ const pmd = {
     <img alt="Contribution Grid Snake" src="https://raw.githubusercontent.com/sudo-pmd/sudo-pmd/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
+-->
 
 ---
 
@@ -159,12 +153,6 @@ const pmd = {
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random Dev Joke" />
 </div>
 
 <br/>
