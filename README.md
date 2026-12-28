@@ -173,7 +173,7 @@ const pmd = {
 <!-- ==================== DISCREET BIRTHDAY COUNTDOWN ==================== -->
 <!-- BIRTHDAY:START -->
 <div align="center">
-  <sub>Next birthday in 245 days &bull; 32.9% of the cycle completed</sub>
+  <sub>Next birthday in 244 days &bull; 33.2% of the cycle completed</sub>
 </div>
 <!-- BIRTHDAY:END -->
 
